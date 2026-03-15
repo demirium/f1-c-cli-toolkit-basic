@@ -99,7 +99,16 @@ Select a GP by number: 1
 
 Bahrain GP Results
 --------------------------------------------------
+
+
 P1  - Max VERSTAPPEN (#1)
 P2  - Sergio PEREZ (#11)
 P3  - Carlos SAINZ (#55)
 ```
+
+---
+
+**Author**: Tolga Demir 
+**Last Updated**: March 2026  
+
+**⭐ Give it a star if you appreciate the beauty of low-level systems programming!**
