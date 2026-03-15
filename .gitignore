@@ -1,0 +1,17 @@
+# Binaries and Executables
+*.exe
+*.o
+*.obj
+
+# Build directories
+f1_lookup
+f1_analyzer
+f1_explorer
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code or IDE specific
+.vscode/
+.idea/
